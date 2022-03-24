@@ -1,0 +1,3 @@
+Welcome to the Common.Utility wiki!
+
+string loginId = gvData.DataKeys[e.RowIndex].Value.ToString();   //获得主键值
